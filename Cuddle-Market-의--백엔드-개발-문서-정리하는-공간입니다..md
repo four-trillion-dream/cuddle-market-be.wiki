@@ -9,10 +9,12 @@
 | Hotfix | `hotfix-1.1.4`             | 배포 이후 긴급 수정 브랜치   |
 | Release| `release-1.1`              | 배포 준비용 브랜치           |
 
-[Feat] 회원가입 API 구현
-[Fix] 로그인 오류 수정 
-[Refactor] Transaction 모델 리팩토링 
-[Docs] README 작성 
-[Test] 계좌 조회 테스트 코드 추가 
-[Chore] requirements.txt 정리 
-[Style] 코드 포맷 정리 
+| 태그      | 메시지 내용                              |
+|-----------|-------------------------------------------|
+| `Feat`    | 회원가입 API 구현                         |
+| `Fix`     | 로그인 오류 수정                          |
+| `Refactor`| Transaction 모델 리팩토링                 |
+| `Docs`    | README 작성                               |
+| `Test`    | 계좌 조회 테스트 코드 추가                |
+| `Chore`   | requirements.txt 정리                     |
+| `Style`   | 코드 포맷 정리                            |
