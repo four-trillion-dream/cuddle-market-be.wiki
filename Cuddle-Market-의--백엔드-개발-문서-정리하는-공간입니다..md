@@ -18,3 +18,30 @@
 | `Test`    | 계좌 조회 테스트 코드 추가                |
 | `Chore`   | requirements.txt 정리                     |
 | `Style`   | 코드 포맷 정리                            |
+
+## 🛠️ 백엔드 개발 규칙
+
+우리 팀의 백엔드는 다음과 같은 기본 원칙에 따라 개발합니다.
+
+---
+
+### 1️⃣ 앱 구조 및 책임 분리
+
+- 기능 단위로 앱을 나눕니다 (ex. users, products, transactions 등)
+- 각 앱은 `models.py`, `serializers.py`, `views.py`, `urls.py` 구조로 구성합니다
+- 공통 로직은 `utils.py`, `permissions.py` 등으로 분리합니다
+
+---
+
+### 2️⃣ API 규칙
+
+- RESTful API 형식으로 작성합니다 (`GET /api/users/`, `POST /api/login/`)
+- 요청/응답은 모두 JSON 형식
+- 응답 형식은 통일합니다:
+
+```json
+{
+  "status": 200,
+  "message": "성공",
+  "data": { ... }
+}
